@@ -1,4 +1,4 @@
-# Code structure
+##  Code structure
 
 * daqana.cc
 * classes:
@@ -8,6 +8,6 @@
 - rootdriver
 
 
-# Python driver
+## Python driver
 
-# Running daqana
+## Running daqana
