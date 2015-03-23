@@ -3,13 +3,10 @@
 * daqana.cc
 * classes:
 
-    1 daq
-
-    2 driver
-
-    3 event
-
-    4 rootdriver
+    + daq
+    + driver
+    + event
+    + rootdriver
 
 
 ## Python driver
