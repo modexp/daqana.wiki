@@ -2,10 +2,10 @@
 
 * main code daqana.cc
 * the classes used for fast data processing
-    + daq [daq](daq)
-    + driver
-    + event
-    + rootdriver
+    + [daq](daq)
+    + [driver](driver)
+    + [event](event)
+    + [rootdriver](rootdriver)
 
 
 ## Python driver
