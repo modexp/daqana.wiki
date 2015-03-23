@@ -7,11 +7,6 @@
     + [event](event)
     + [rootdriver](rootdriver)
 
-1. a 
-1. b
-
-
-
 ## Python driver
 
 ## Running daqana
