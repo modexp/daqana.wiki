@@ -2,7 +2,7 @@
 
 * main code daqana.cc
 * the classes used for fast data processing
-    + daq
+    + daq [daq](daq)
     + driver
     + event
     + rootdriver
